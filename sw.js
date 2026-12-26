@@ -1,4 +1,4 @@
-const C='solbaram-57';const B='solbaram-bgm1';
+const C='solbaram-58';const B='solbaram-bgm1';
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(['./','manifest.webmanifest','icon-192.png','icon-512.png'])));self.skipWaiting()});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('solbaram-')&&x!==C&&x!==B).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 /* 연결되면 새 버전, 끊기면 저장해 둔 것 */
